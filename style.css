@@ -424,6 +424,9 @@ a.card:hover { transform: translateY(-4px); box-shadow: 0 8px 28px rgba(0,120,11
 .theme-jaju .open-banner h3 { font-family: var(--font-display); font-weight: 600; }
 .theme-jaju .open-banner p { opacity: 1; }
 .theme-jaju .open-banner .btn { background: var(--jaju); color: var(--on-jaju); }
+.open-banner .taste-line { margin-top: 10px; font-weight: 700; }
+.open-banner .taste-line a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.taste-card p { margin-top: 8px; }
 
 /* 자주국어 푸터 — 정사각형 로고 + 바람나무숲 교육연구소(namu) */
 .theme-jaju .site-footer { background: var(--surface); color: var(--ink-muted); border-top: 1px solid var(--border); }

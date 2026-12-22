@@ -111,7 +111,22 @@ function initJajuApply() {
 }
 
 /* ── 초기화: 페이지에 존재하는 요소만 채운다 ── */
+/* ── 씨앗반 맛보기 안내: 마감 표시 · 날짜가 지나면 숨기기 (config.js) ── */
+function initTaste() {
+  const boxes = document.querySelectorAll('[data-taste]');
+  if (!boxes.length) return;
+  if (SITE.tasteUntil && Date.now() >= new Date(SITE.tasteUntil).getTime()) {
+    boxes.forEach(b => { b.hidden = true; });
+    return;
+  }
+  if (SITE.tasteFull) {
+    document.querySelectorAll('[data-taste-full]').forEach(e => { e.hidden = false; });
+    document.querySelectorAll('[data-taste-open]').forEach(e => { e.hidden = true; });
+  }
+}
+
 document.addEventListener('DOMContentLoaded', () => {
+  initTaste();
   loadJajuSchedule();
   initJajuApply();
 });

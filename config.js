@@ -14,4 +14,10 @@ const SITE = {
   jajuScriptUrl: '',
   jajuPhone: '010-7207-9004',
   jajuKakaoUrl: 'https://pf.kakao.com/_qQZNX',   // 자주국어 카카오채널 개설 후 주소 입력 (예: https://pf.kakao.com/_xxxx)
+
+  /* ── 씨앗반 무료 맛보기 수업(2027-01-09 토 10:00~11:00) ──
+     tasteFull : 9명이 차면 true로 → '신청 마감'으로 바뀌고 신청 버튼이 숨겨집니다
+     tasteUntil: 이 시각이 지나면 첫 화면과 상담·신청 페이지의 안내가 저절로 숨겨집니다 */
+  tasteFull: false,
+  tasteUntil: '2027-01-10T00:00:00+09:00',
 };
